@@ -6,7 +6,7 @@
 
 ## 🛠️ Skills
 <div align="center">
-    <img src="https://skillicons.dev/icons?i=rust,ocaml,go,c,cpp,python,godot" /><br>
+    <img src="https://skillicons.dev/icons?i=rust,ocaml,go,c,cpp,java,python,godot" /><br>
     <img src="https://skillicons.dev/icons?i=git,docker,vscode,linux,obsidian" /><br>
 </div>
 
