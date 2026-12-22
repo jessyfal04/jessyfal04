@@ -1,7 +1,7 @@
 # 👋🏾 Helloooo I'm Yepssy
 <div align="center">
     Master’s student in Computer Science at Sorbonne University, France. 
-    <br> Interested in <b>Static Analysis for Software Security and Reliability</b>.
+    <br> Interested in <b>Program Analysis for Software Security and Reliability</b>.
 </div>
 
 ## 🛠️ Skills
