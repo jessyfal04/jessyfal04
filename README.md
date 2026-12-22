@@ -6,8 +6,8 @@
 
 ## 🛠️ Skills
 <div align="center">
-    <img src="https://skillicons.dev/icons?i=rust,go,c,cpp,ocaml,python,godot" /><br>
-    <img src="https://skillicons.dev/icons?i=vscode,git,docker,linux,obsidian" /><br>
+    <img src="https://skillicons.dev/icons?i=rust,ocaml,go,c,cpp,python,godot" /><br>
+    <img src="https://skillicons.dev/icons?i=git,docker,vscode,linux,obsidian" /><br>
 </div>
 
 ## 🌱 Blog
