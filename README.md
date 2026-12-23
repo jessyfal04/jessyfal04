@@ -1,6 +1,7 @@
 # 👋🏾 Helloooo I'm Yepssy
 <div align="center">
-    Student in Computer Science interested in <b>Program Analysis for Software Security and Reliability</b>.
+    Student in Computer Science interested in <b>Program Analysis for Software Security and Reliability</b>. <br>
+    Independently exploring Korean language, Hanja, history, and culture.
 </div>
 
 ## 🛠️ Skills
